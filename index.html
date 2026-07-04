@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vertex Achievers | Premium Coaching Institute for JEE, NEET &amp; Foundation</title>
+  <meta name="description" content="Vertex Achievers is a premier coaching institute for JEE, NEET, Foundation (8-10) and Board Excellence programs, guided by IIT & AIIMS alumni faculty with a 15-year legacy of results.">
+  <meta name="keywords" content="coaching institute, JEE coaching, NEET coaching, foundation classes, board exam coaching, Vertex Achievers">
+  <meta name="author" content="Vertex Achievers Academy">
+  <meta property="og:title" content="Vertex Achievers | Premium Coaching Institute">
+  <meta property="og:description" content="Where ambition meets method. Join 15 years of proven mentorship for JEE, NEET and Board success.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>♦</text></svg>">
+
+  <!-- Preconnect & Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS (Latest CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Swiper.js CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+
+  <!-- Custom Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+
+  <script>
+    // Tailwind theme extension — design tokens for Vertex Achievers
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            ink: {
+              DEFAULT: '#0D1220',
+              2: '#161D33',
+              3: '#1E2740',
+            },
+            paper: {
+              DEFAULT: '#FAF7F0',
+              2: '#F2EDE0',
+            },
+            gold: {
+              DEFAULT: '#CB9A3D',
+              bright: '#E8B85C',
+              deep: '#9C7527',
+            },
+            emerald: {
+              DEFAULT: '#1F6F5C',
+              bright: '#2E9683',
+            },
+          },
+          fontFamily: {
+            display: ['Sora', 'sans-serif'],
+            body: ['Inter', 'sans-serif'],
+            mono: ['IBM Plex Mono', 'monospace'],
+          },
+          boxShadow: {
+            'gold-glow': '0 0 40px -8px rgba(203,154,61,0.45)',
+            'soft': '0 20px 60px -20px rgba(13,18,32,0.35)',
+          },
+        },
+      },
+    };
+  </script>
+</head>
+
+<body class="font-body bg-paper text-ink dark:bg-ink dark:text-paper transition-colors duration-500">
+
+  <!-- ============================= -->
+  <!-- LOADING SCREEN                -->
+  <!-- ============================= -->
+  <div id="loading-screen" class="fixed inset-0 z-[999] flex flex-col items-center justify-center bg-ink" aria-hidden="true">
+    <div class="loader-mark font-display font-extrabold text-4xl md:text-5xl text-paper tracking-tight">
+      VERTEX<span class="text-gold">.</span>
+    </div>
+    <div class="loader-bar mt-6 w-40 h-[3px] bg-ink-3 rounded-full overflow-hidden">
+      <div class="loader-bar-fill h-full bg-gold"></div>
+    </div>
+    <p class="mt-4 text-xs font-mono tracking-[0.3em] text-paper/50 uppercase">Preparing your ascent</p>
+  </div>
+
+  <!-- ============================= -->
+  <!-- SKIP LINK (Accessibility)     -->
+  <!-- ============================= -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ============================= -->
+  <!-- NAVBAR                        -->
+  <!-- ============================= -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-50 transition-all duration-300">
+    <nav class="nav-inner max-w-7xl mx-auto flex items-center justify-between px-5 md:px-8 py-4" aria-label="Primary navigation">
+      <a href="#home" class="flex items-center gap-2 font-display font-extrabold text-xl md:text-2xl tracking-tight" aria-label="Vertex Achievers home">
+        <span class="inline-flex items-center justify-center w-9 h-9 rounded-lg bg-gradient-to-br from-gold to-gold-deep text-ink shadow-gold-glow">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 20h20L12 2z" fill="currentColor"/></svg>
+        </span>
+        Vertex<span class="text-gold">Achievers</span>
+      </a>
+
+      <ul class="hidden lg:flex items-center gap-9 font-medium text-sm nav-links">
+        <li><a href="#home" class="nav-link active" data-nav="home">Home</a></li>
+        <li><a href="#about" class="nav-link" data-nav="about">About</a></li>
+        <li><a href="#courses" class="nav-link" data-nav="courses">Courses</a></li>
+        <li><a href="#testimonials" class="nav-link" data-nav="testimonials">Results</a></li>
+        <li><a href="#contact" class="nav-link" data-nav="contact">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <!-- Dark mode toggle -->
+        <button id="dark-toggle" type="button" aria-label="Toggle dark mode" class="w-10 h-10 rounded-full flex items-center justify-center border border-ink/10 dark:border-paper/15 hover:border-gold transition-colors duration-300">
+          <svg id="icon-sun" class="w-[18px] h-[18px] hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg id="icon-moon" class="w-[18px] h-[18px]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.8A9 9 0 1111.2 3 7 7 0 0021 12.8z"/></svg>
+        </button>
+
+        <a href="#courses" class="hidden md:inline-flex btn-primary">Enroll Now</a>
+
+        <!-- Mobile menu toggle -->
+        <button id="menu-toggle" type="button" aria-label="Open menu" aria-expanded="false" class="lg:hidden w-10 h-10 rounded-full flex items-center justify-center border border-ink/10 dark:border-paper/15">
+          <svg id="icon-menu" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+          <svg id="icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile menu panel -->
+    <div id="mobile-menu" class="lg:hidden mobile-menu">
+      <ul class="flex flex-col gap-1 px-6 py-6 font-medium">
+        <li><a href="#home" class="mobile-link" data-nav="home">Home</a></li>
+        <li><a href="#about" class="mobile-link" data-nav="about">About</a></li>
+        <li><a href="#courses" class="mobile-link" data-nav="courses">Courses</a></li>
+        <li><a href="#testimonials" class="mobile-link" data-nav="testimonials">Results</a></li>
+        <li><a href="#contact" class="mobile-link" data-nav="contact">Contact</a></li>
+        <li class="pt-3"><a href="#courses" class="btn-primary w-full justify-center">Enroll Now</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- ============================= -->
+    <!-- HOME / HERO                   -->
+    <!-- ============================= -->
+    <section id="home" class="relative overflow-hidden pt-32 md:pt-40 pb-20 hero-bg" aria-label="Hero">
+      <!-- decorative gradient blobs -->
+      <div class="blob blob-gold" aria-hidden="true"></div>
+      <div class="blob blob-emerald" aria-hidden="true"></div>
+
+      <div class="max-w-7xl mx-auto px-5 md:px-8 relative z-10">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+          <div class="reveal-up">
+            <span class="eyebrow">15-Year Legacy · IIT &amp; AIIMS Faculty</span>
+            <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl leading-[1.08] mt-5">
+              Where Ambition <span class="text-gradient-gold">Meets Method.</span>
+            </h1>
+            <p class="mt-6 text-lg text-ink/70 dark:text-paper/70 max-w-xl leading-relaxed">
+              Vertex Achievers builds rank-holders, not just result cards. Structured mentorship, obsessive doubt-resolution and a faculty bench drawn from IIT Bombay, AIIMS Delhi and BITS Pilani — for JEE, NEET, Foundation and Board programs.
+            </p>
+            <div class="mt-9 flex flex-wrap gap-4">
+              <a href="#courses" class="btn-primary">Explore Courses</a>
+              <a href="#contact" class="btn-outline">Book a Free Counselling Call</a>
+            </div>
+
+            <!-- Quick stats -->
+            <dl class="grid grid-cols-3 gap-6 mt-12 max-w-md">
+              <div>
+                <dt class="sr-only">Selections</dt>
+                <dd class="font-display font-extrabold text-3xl counter" data-count="1200">0</dd>
+                <p class="text-xs uppercase tracking-wider text-ink/50 dark:text-paper/50 mt-1">Top-College Selections</p>
+              </div>
+              <div>
+                <dt class="sr-only">Result Rate</dt>
+                <dd class="font-display font-extrabold text-3xl"><span class="counter" data-count="98">0</span>%</dd>
+                <p class="text-xs uppercase tracking-wider text-ink/50 dark:text-paper/50 mt-1">Result Consistency</p>
+              </div>
+              <div>
+                <dt class="sr-only">Years</dt>
+                <dd class="font-display font-extrabold text-3xl counter" data-count="15">0</dd>
+                <p class="text-xs uppercase tracking-wider text-ink/50 dark:text-paper/50 mt-1">Years of Excellence</p>
+              </div>
+            </dl>
+          </div>
+
+          <!-- Hero visual: floating rank cards -->
+          <div class="relative reveal-up hidden lg:block" style="animation-delay:.15s">
+            <div class="rank-card rank-card-1 glass-card">
+              <p class="font-mono text-xs text-gold uppercase tracking-widest">JEE Advanced</p>
+              <p class="font-display font-bold text-2xl mt-1">AIR 42</p>
+              <p class="text-sm text-ink/60 dark:text-paper/60">Aarav Patel</p>
+            </div>
+            <div class="rank-card rank-card-2 glass-card">
+              <p class="font-mono text-xs text-emerald uppercase tracking-widest">NEET UG</p>
+              <p class="font-display font-bold text-2xl mt-1">99.8%ile</p>
+              <p class="text-sm text-ink/60 dark:text-paper/60">Diya Shah</p>
+            </div>
+            <div class="rank-card rank-card-3 glass-card">
+              <p class="font-mono text-xs text-gold uppercase tracking-widest">JEE Main</p>
+              <p class="font-display font-bold text-2xl mt-1">AIR 210</p>
+              <p class="text-sm text-ink/60 dark:text-paper/60">Kunal Mehta</p>
+            </div>
+            <div class="hero-photo-frame">
+              <div class="hero-photo"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Signature element: Results Ticker -->
+      <div class="ticker-wrap mt-16" role="marquee" aria-label="Recent student results">
+        <div class="ticker-track">
+          <span class="ticker-item">AIR 42 — Aarav Patel, JEE Advanced</span>
+          <span class="ticker-item">99.8%ile — Diya Shah, NEET UG</span>
+          <span class="ticker-item">AIR 210 — Kunal Mehta, JEE Main</span>
+          <span class="ticker-item">AIIMS Delhi — Riya Sen</span>
+          <span class="ticker-item">AIR 88 — Devansh Rao, JEE Advanced</span>
+          <span class="ticker-item">99.5%ile — Priya Nair, NEET UG</span>
+          <span class="ticker-item">IIT Bombay — Yash Kulkarni</span>
+          <span class="ticker-item">State Topper — Meera Joshi, Board 12th</span>
+          <!-- duplicate set for seamless loop -->
+          <span class="ticker-item" aria-hidden="true">AIR 42 — Aarav Patel, JEE Advanced</span>
+          <span class="ticker-item" aria-hidden="true">99.8%ile — Diya Shah, NEET UG</span>
+          <span class="ticker-item" aria-hidden="true">AIR 210 — Kunal Mehta, JEE Main</span>
+          <span class="ticker-item" aria-hidden="true">AIIMS Delhi — Riya Sen</span>
+          <span class="ticker-item" aria-hidden="true">AIR 88 — Devansh Rao, JEE Advanced</span>
+          <span class="ticker-item" aria-hidden="true">99.5%ile — Priya Nair, NEET UG</span>
+          <span class="ticker-item" aria-hidden="true">IIT Bombay — Yash Kulkarni</span>
+          <span class="ticker-item" aria-hidden="true">State Topper — Meera Joshi, Board 12th</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- WHY CHOOSE US                 -->
+    <!-- ============================= -->
+    <section id="why-us" class="section-pad" aria-label="Why choose us">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Why Vertex</span>
+          <h2 class="section-title">A method built around the learner, not the batch.</h2>
+          <p class="section-sub">Every decision — batch size, doubt access, test cadence — is engineered around one goal: your rank.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+          <div class="feature-card reveal-up">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l3 6 6 .9-4.5 4.2 1 6.4L12 16.9 6.5 19.5l1-6.4L3 8.9 9 8l3-6z"/></svg></div>
+            <h3 class="feature-title">IIT &amp; AIIMS Faculty</h3>
+            <p class="feature-text">Every subject head is an alumnus of a top-tier institute, teaching the exam the way it's actually set.</p>
+          </div>
+          <div class="feature-card reveal-up" style="animation-delay:.08s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2M9 11a4 4 0 100-8 4 4 0 000 8zM23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg></div>
+            <h3 class="feature-title">Small Batch Cohorts</h3>
+            <p class="feature-text">Capped batch sizes so every doubt gets resolved in-class, not deferred to a queue.</p>
+          </div>
+          <div class="feature-card reveal-up" style="animation-delay:.16s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 11l3 3L22 4M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/></svg></div>
+            <h3 class="feature-title">Weekly Diagnostic Tests</h3>
+            <p class="feature-text">All-India ranked mock tests every week, with item-level analysis, not just a score.</p>
+          </div>
+          <div class="feature-card reveal-up" style="animation-delay:.24s">
+            <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20.8 4.6c-1.6-1.6-4.2-1.6-5.8 0L12 7.6 9 4.6c-1.6-1.6-4.2-1.6-5.8 0-1.6 1.6-1.6 4.2 0 5.8L12 19l8.8-8.6c1.6-1.6 1.6-4.2 0-5.8z"/></svg></div>
+            <h3 class="feature-title">Parent-Mentor Loop</h3>
+            <p class="feature-text">Monthly progress calls with parents, so support at home matches strategy in class.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- FEATURES / PROGRAM PILLARS    -->
+    <!-- ============================= -->
+    <section id="features" class="section-pad bg-ink-2/[0.02] dark:bg-paper/[0.02]" aria-label="Program features">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+          <div class="reveal-up order-2 lg:order-1">
+            <div class="grid sm:grid-cols-2 gap-5">
+              <div class="pillar-card">
+                <p class="font-mono text-xs text-gold">01 / Curriculum</p>
+                <h4 class="font-display font-semibold text-lg mt-2">NCERT-first, Olympiad-deep</h4>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Concepts built from board fundamentals, stress-tested with Olympiad-grade problems.</p>
+              </div>
+              <div class="pillar-card mt-0 sm:mt-8">
+                <p class="font-mono text-xs text-emerald">02 / Doubt Support</p>
+                <h4 class="font-display font-semibold text-lg mt-2">Same-day doubt resolution</h4>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Dedicated doubt desks after every session — no doubt carries into the next class.</p>
+              </div>
+              <div class="pillar-card">
+                <p class="font-mono text-xs text-gold">03 / Study Material</p>
+                <h4 class="font-display font-semibold text-lg mt-2">In-house modules</h4>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Modules revised every year against the latest exam pattern and cut-offs.</p>
+              </div>
+              <div class="pillar-card mt-0 sm:mt-8">
+                <p class="font-mono text-xs text-emerald">04 / Mentorship</p>
+                <h4 class="font-display font-semibold text-lg mt-2">1:1 rank-strategy sessions</h4>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Personal mentors track attempts, accuracy and speed — and adjust strategy monthly.</p>
+              </div>
+            </div>
+          </div>
+          <div class="reveal-up order-1 lg:order-2">
+            <span class="eyebrow">The Vertex System</span>
+            <h2 class="section-title !text-left">Four pillars behind every rank we produce.</h2>
+            <p class="section-sub !text-left !mx-0">It isn't one big trick — it's four disciplined systems, run every single week, for every single student.</p>
+            <a href="#courses" class="btn-outline mt-8">See Programs</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- TESTIMONIALS SLIDER            -->
+    <!-- ============================= -->
+    <section id="testimonials" class="section-pad" aria-label="Student testimonials">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Voices of Vertex</span>
+          <h2 class="section-title">Told by the students who made it.</h2>
+        </div>
+
+        <div class="swiper testimonials-swiper mt-14">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor"><path d="M10 8c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L10 8zm14 0c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L24 8z"/></svg>
+                <p class="testimonial-text">Vertex didn't just teach me Physics — they taught me how to attempt a paper. My mock rank jumped from 8,000 to inside the top 300 in five months.</p>
+                <div class="testimonial-person">
+                  <div class="avatar" style="background:linear-gradient(135deg,#CB9A3D,#9C7527)">AP</div>
+                  <div>
+                    <p class="font-semibold">Aarav Patel</p>
+                    <p class="text-xs text-ink/50 dark:text-paper/50">AIR 42, JEE Advanced</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor"><path d="M10 8c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L10 8zm14 0c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L24 8z"/></svg>
+                <p class="testimonial-text">The weekly tests felt brutal at first, but by the time NEET arrived, the real exam felt easier than our Sunday mocks. That's the Vertex difference.</p>
+                <div class="testimonial-person">
+                  <div class="avatar" style="background:linear-gradient(135deg,#1F6F5C,#123f34)">DS</div>
+                  <div>
+                    <p class="font-semibold">Diya Shah</p>
+                    <p class="text-xs text-ink/50 dark:text-paper/50">99.8 %ile, NEET UG</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor"><path d="M10 8c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L10 8zm14 0c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L24 8z"/></svg>
+                <p class="testimonial-text">My mentor caught that I was losing time on Organic Chemistry three months before the exam. That one correction is why I made it to AIIMS Delhi.</p>
+                <div class="testimonial-person">
+                  <div class="avatar" style="background:linear-gradient(135deg,#CB9A3D,#9C7527)">RS</div>
+                  <div>
+                    <p class="font-semibold">Riya Sen</p>
+                    <p class="text-xs text-ink/50 dark:text-paper/50">Selected, AIIMS Delhi</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor"><path d="M10 8c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L10 8zm14 0c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L24 8z"/></svg>
+                <p class="testimonial-text">I joined the Foundation batch in Class 9 not knowing what I wanted. By Class 10 boards, I'd topped the state — Vertex built the base early.</p>
+                <div class="testimonial-person">
+                  <div class="avatar" style="background:linear-gradient(135deg,#1F6F5C,#123f34)">MJ</div>
+                  <div>
+                    <p class="font-semibold">Meera Joshi</p>
+                    <p class="text-xs text-ink/50 dark:text-paper/50">State Topper, Board 12th</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div class="testimonial-card">
+                <svg class="quote-mark" viewBox="0 0 32 32" fill="currentColor"><path d="M10 8c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L10 8zm14 0c-4 2-6 6-6 10 0 3.3 2.2 5.5 5 5.5s5-2.2 5-5c0-2.5-1.6-4.4-4-5 .3-2 1.6-3.6 4-4.5L24 8z"/></svg>
+                <p class="testimonial-text">Small batches meant the faculty knew my weak chapters by name. There was nowhere to hide, and that's exactly what I needed.</p>
+                <div class="testimonial-person">
+                  <div class="avatar" style="background:linear-gradient(135deg,#CB9A3D,#9C7527)">YK</div>
+                  <div>
+                    <p class="font-semibold">Yash Kulkarni</p>
+                    <p class="text-xs text-ink/50 dark:text-paper/50">Selected, IIT Bombay</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev testimonial-nav-prev"></div>
+          <div class="swiper-button-next testimonial-nav-next"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- RECENT EVENTS SLIDER           -->
+    <!-- ============================= -->
+    <section id="events" class="section-pad bg-ink-2/[0.02] dark:bg-paper/[0.02]" aria-label="Recent events">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Campus Life</span>
+          <h2 class="section-title">Recent events at Vertex.</h2>
+        </div>
+
+        <div class="swiper events-swiper mt-14">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <article class="event-card">
+                <div class="event-media" style="background:linear-gradient(135deg,#1E2740,#0D1220)">
+                  <span class="event-date">18 Jun</span>
+                </div>
+                <div class="event-body">
+                  <h3 class="font-display font-semibold text-lg">National Mock Test Day</h3>
+                  <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Over 3,000 students across 6 centres attempted a full-syllabus AIR-ranked mock under real exam conditions.</p>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="event-card">
+                <div class="event-media" style="background:linear-gradient(135deg,#9C7527,#CB9A3D)">
+                  <span class="event-date">02 May</span>
+                </div>
+                <div class="event-body">
+                  <h3 class="font-display font-semibold text-lg">Alumni Rank-Talk Series</h3>
+                  <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">IIT and AIIMS alumni returned to share the exact study logs that took them to the top ranks.</p>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="event-card">
+                <div class="event-media" style="background:linear-gradient(135deg,#123f34,#1F6F5C)">
+                  <span class="event-date">14 Apr</span>
+                </div>
+                <div class="event-body">
+                  <h3 class="font-display font-semibold text-lg">Parent Orientation 2026</h3>
+                  <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">A full walkthrough of the new batch structure, test calendar and mentor-assignment process.</p>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="event-card">
+                <div class="event-media" style="background:linear-gradient(135deg,#0D1220,#1E2740)">
+                  <span class="event-date">29 Mar</span>
+                </div>
+                <div class="event-body">
+                  <h3 class="font-display font-semibold text-lg">Foundation Science Fair</h3>
+                  <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Class 8-10 students presented independent science projects judged by faculty and industry mentors.</p>
+                </div>
+              </article>
+            </div>
+            <div class="swiper-slide">
+              <article class="event-card">
+                <div class="event-media" style="background:linear-gradient(135deg,#CB9A3D,#9C7527)">
+                  <span class="event-date">10 Mar</span>
+                </div>
+                <div class="event-body">
+                  <h3 class="font-display font-semibold text-lg">Scholarship Test 2026</h3>
+                  <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Our annual entrance-cum-scholarship exam, awarding up to 90% fee waivers to top scorers.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- CTA                            -->
+    <!-- ============================= -->
+    <section class="section-pad" aria-label="Call to action">
+      <div class="max-w-6xl mx-auto px-5 md:px-8">
+        <div class="cta-banner reveal-up">
+          <div>
+            <h2 class="font-display font-extrabold text-3xl md:text-4xl leading-tight">Seats for the 2026-27 batch are filling up.</h2>
+            <p class="mt-3 text-paper/75 max-w-lg">Book a free counselling call and get a personalised study roadmap before you enroll.</p>
+          </div>
+          <a href="#contact" class="btn-primary shrink-0">Book Free Counselling</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- ABOUT PAGE                     -->
+    <!-- ============================= -->
+    <section id="about" class="section-pad" aria-label="About Vertex Achievers">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="grid lg:grid-cols-2 gap-14 items-center">
+          <div class="reveal-up">
+            <span class="eyebrow">About Us</span>
+            <h2 class="section-title !text-left">Fifteen years of turning preparation into rank.</h2>
+            <p class="mt-5 text-ink/70 dark:text-paper/70 leading-relaxed">
+              Founded in 2011 by a small group of IIT and AIIMS graduates, Vertex Achievers began as a single classroom of 20 students. Today, across three centres, we run structured JEE, NEET, Foundation and Board Excellence programs for over 4,000 students a year — without ever losing the small-batch, mentor-first philosophy we started with.
+            </p>
+            <p class="mt-4 text-ink/70 dark:text-paper/70 leading-relaxed">
+              We measure ourselves by one number: how many of our students walked into the exam hall genuinely ready. Everything else — the faculty we hire, the tests we design, the material we write — is built backward from that.
+            </p>
+
+            <div class="grid grid-cols-2 gap-6 mt-8">
+              <div class="glass-card !p-5">
+                <h3 class="font-display font-semibold text-base mb-2 flex items-center gap-2">
+                  <svg class="w-5 h-5 text-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2l2.4 7.2H22l-6 4.4 2.3 7.1L12 16.3l-6.3 4.4 2.3-7.1-6-4.4h7.6z"/></svg>
+                  Our Mission
+                </h3>
+                <p class="text-sm text-ink/60 dark:text-paper/60">To make top-rank preparation a matter of method and mentorship — available and disciplined for every serious student.</p>
+              </div>
+              <div class="glass-card !p-5">
+                <h3 class="font-display font-semibold text-base mb-2 flex items-center gap-2">
+                  <svg class="w-5 h-5 text-emerald" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"/><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7-10-7-10-7z"/></svg>
+                  Our Vision
+                </h3>
+                <p class="text-sm text-ink/60 dark:text-paper/60">To be the institute alumni credit first when asked, "who actually got you there?" — not just where you enrolled.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="reveal-up grid grid-cols-2 gap-5">
+            <div class="about-photo about-photo-tall" style="background:linear-gradient(160deg,#1E2740,#0D1220)"></div>
+            <div class="flex flex-col gap-5">
+              <div class="about-photo" style="background:linear-gradient(160deg,#CB9A3D,#9C7527)"></div>
+              <div class="about-photo" style="background:linear-gradient(160deg,#2E9683,#123f34)"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Achievements strip -->
+        <div class="achievements-strip reveal-up mt-20">
+          <div>
+            <p class="font-display font-extrabold text-3xl md:text-4xl"><span class="counter" data-count="1200">0</span>+</p>
+            <p class="text-xs uppercase tracking-wider text-paper/60 mt-1">Selections in top colleges</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-3xl md:text-4xl"><span class="counter" data-count="4000">0</span>+</p>
+            <p class="text-xs uppercase tracking-wider text-paper/60 mt-1">Students mentored yearly</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-3xl md:text-4xl"><span class="counter" data-count="42">0</span></p>
+            <p class="text-xs uppercase tracking-wider text-paper/60 mt-1">Faculty across 3 centres</p>
+          </div>
+          <div>
+            <p class="font-display font-extrabold text-3xl md:text-4xl"><span class="counter" data-count="15">0</span></p>
+            <p class="text-xs uppercase tracking-wider text-paper/60 mt-1">Years of excellence</p>
+          </div>
+        </div>
+
+        <!-- Team -->
+        <div class="section-head reveal-up mt-24">
+          <span class="eyebrow">Leadership</span>
+          <h2 class="section-title">The people behind the method.</h2>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+          <div class="team-card reveal-up">
+            <div class="team-photo" style="background:linear-gradient(160deg,#CB9A3D,#9C7527)"></div>
+            <h3 class="font-display font-semibold text-lg mt-4">Dr. Anand Verma</h3>
+            <p class="text-xs uppercase tracking-wider text-gold mt-1">Founder &amp; Director</p>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">IIT Bombay alumnus, 18 years in JEE mentorship and curriculum design.</p>
+          </div>
+          <div class="team-card reveal-up" style="animation-delay:.08s">
+            <div class="team-photo" style="background:linear-gradient(160deg,#1F6F5C,#123f34)"></div>
+            <h3 class="font-display font-semibold text-lg mt-4">Dr. Sneha Kapoor</h3>
+            <p class="text-xs uppercase tracking-wider text-emerald mt-1">Head of Biology</p>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">AIIMS Delhi graduate leading the NEET Biology faculty and content team.</p>
+          </div>
+          <div class="team-card reveal-up" style="animation-delay:.16s">
+            <div class="team-photo" style="background:linear-gradient(160deg,#1E2740,#0D1220)"></div>
+            <h3 class="font-display font-semibold text-lg mt-4">Rohit Malhotra</h3>
+            <p class="text-xs uppercase tracking-wider text-gold mt-1">Head of Physics</p>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">BITS Pilani alumnus known for turning Mechanics from feared to favourite.</p>
+          </div>
+          <div class="team-card reveal-up" style="animation-delay:.24s">
+            <div class="team-photo" style="background:linear-gradient(160deg,#9C7527,#CB9A3D)"></div>
+            <h3 class="font-display font-semibold text-lg mt-4">Kavita Rao</h3>
+            <p class="text-xs uppercase tracking-wider text-emerald mt-1">Head Counsellor</p>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Runs the parent-mentor loop and student wellbeing programs across centres.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- COURSES PAGE                   -->
+    <!-- ============================= -->
+    <section id="courses" class="section-pad bg-ink-2/[0.02] dark:bg-paper/[0.02]" aria-label="Our courses">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Programs</span>
+          <h2 class="section-title">Choose your track.</h2>
+          <p class="section-sub">Every program includes weekly tests, in-house material and a personal mentor — priced transparently.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 mt-14">
+
+          <!-- Course 1 -->
+          <article class="course-card reveal-up">
+            <div class="course-tag">Most Popular</div>
+            <h3 class="font-display font-bold text-xl mt-3">JEE Main &amp; Advanced</h3>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">For Class 11, 12 &amp; Droppers targeting IITs, NITs and IIITs.</p>
+            <ul class="course-meta">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Duration: 1–2 Years</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M2 10h20"/></svg> Batch: Mon–Sat</li>
+            </ul>
+            <div class="course-fee">
+              <span class="font-display font-extrabold text-2xl">₹1,25,000</span>
+              <span class="text-xs text-ink/50 dark:text-paper/50">/ full program</span>
+            </div>
+            <button type="button" class="btn-primary w-full justify-center mt-5 enroll-btn" data-course="JEE Main & Advanced">Enroll Now</button>
+          </article>
+
+          <!-- Course 2 -->
+          <article class="course-card reveal-up" style="animation-delay:.08s">
+            <div class="course-tag course-tag-emerald">High Success Rate</div>
+            <h3 class="font-display font-bold text-xl mt-3">NEET UG</h3>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">For Class 11, 12 &amp; Droppers targeting AIIMS and top medical colleges.</p>
+            <ul class="course-meta">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Duration: 1–2 Years</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M2 10h20"/></svg> Batch: Mon–Sat</li>
+            </ul>
+            <div class="course-fee">
+              <span class="font-display font-extrabold text-2xl">₹1,15,000</span>
+              <span class="text-xs text-ink/50 dark:text-paper/50">/ full program</span>
+            </div>
+            <button type="button" class="btn-primary w-full justify-center mt-5 enroll-btn" data-course="NEET UG">Enroll Now</button>
+          </article>
+
+          <!-- Course 3 -->
+          <article class="course-card reveal-up" style="animation-delay:.16s">
+            <div class="course-tag course-tag-emerald">Early Foundation</div>
+            <h3 class="font-display font-bold text-xl mt-3">Foundation (Class 8–10)</h3>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Builds conceptual depth in Maths &amp; Science ahead of JEE/NEET tracks.</p>
+            <ul class="course-meta">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Duration: 1 Year</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M2 10h20"/></svg> Batch: Weekends</li>
+            </ul>
+            <div class="course-fee">
+              <span class="font-display font-extrabold text-2xl">₹65,000</span>
+              <span class="text-xs text-ink/50 dark:text-paper/50">/ year</span>
+            </div>
+            <button type="button" class="btn-primary w-full justify-center mt-5 enroll-btn" data-course="Foundation (Class 8-10)">Enroll Now</button>
+          </article>
+
+          <!-- Course 4 -->
+          <article class="course-card reveal-up" style="animation-delay:.24s">
+            <div class="course-tag">Board Focus</div>
+            <h3 class="font-display font-bold text-xl mt-3">Board Excellence</h3>
+            <p class="text-sm text-ink/60 dark:text-paper/60 mt-2">Class 10 &amp; 12 board-specific preparation for top percentile scores.</p>
+            <ul class="course-meta">
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 3"/></svg> Duration: 1 Year</li>
+              <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v9a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M2 10h20"/></svg> Batch: Mon–Fri</li>
+            </ul>
+            <div class="course-fee">
+              <span class="font-display font-extrabold text-2xl">₹45,000</span>
+              <span class="text-xs text-ink/50 dark:text-paper/50">/ year</span>
+            </div>
+            <button type="button" class="btn-primary w-full justify-center mt-5 enroll-btn" data-course="Board Excellence">Enroll Now</button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================= -->
+    <!-- CONTACT PAGE                   -->
+    <!-- ============================= -->
+    <section id="contact" class="section-pad" aria-label="Contact us">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="section-head reveal-up">
+          <span class="eyebrow">Get In Touch</span>
+          <h2 class="section-title">Let's plan your next steps.</h2>
+          <p class="section-sub">Reach out for admissions, scholarship tests, or a free counselling session.</p>
+        </div>
+
+        <div class="grid lg:grid-cols-5 gap-10 mt-14">
+
+          <!-- Contact info + map -->
+          <div class="lg:col-span-2 reveal-up flex flex-col gap-6">
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div>
+                <h3 class="font-semibold">Campus Address</h3>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-1">4th Floor, Vertex Tower, Ring Road, Surat, Gujarat 395002</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3 19.5 19.5 0 01-6-6 19.8 19.8 0 01-3-8.7A2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 3a2 2 0 01-.4 2.1L8 10.3a16 16 0 006 6l1.5-1.5a2 2 0 012.1-.4c1 .3 2 .5 3 .7a2 2 0 011.4 2z"/></svg></div>
+              <div>
+                <h3 class="font-semibold">Call Admissions</h3>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-1">+91 98765 43210 &middot; Mon–Sat, 9 AM–7 PM</p>
+              </div>
+            </div>
+            <div class="contact-info-card">
+              <div class="contact-info-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
+              <div>
+                <h3 class="font-semibold">Email Us</h3>
+                <p class="text-sm text-ink/60 dark:text-paper/60 mt-1">admissions@vertexachievers.example</p>
+              </div>
+            </div>
+
+            <!-- Google Map -->
+            <div class="map-wrap">
+              <iframe
+                title="Vertex Achievers campus location map"
+                src="https://www.google.com/maps?q=Surat%2C%20Gujarat&output=embed"
+                width="100%" height="260" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+            </div>
+          </div>
+
+          <!-- Contact form -->
+          <div class="lg:col-span-3 reveal-up">
+            <form id="contact-form" class="contact-form glass-card" novalidate>
+              <h3 class="font-display font-semibold text-xl mb-1">Send us a message</h3>
+              <p class="text-sm text-ink/60 dark:text-paper/60 mb-6">We usually reply within one business day.</p>
+
+              <div id="form-success" class="form-alert form-alert-success hidden" role="status">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.1V12a10 10 0 11-5.9-9.1"/><path d="M22 4L12 14.01l-3-3"/></svg>
+                Thanks! Your message has been sent — our counsellor will call you shortly.
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-5">
+                <div class="form-group">
+                  <label for="name">Full Name <span class="req">*</span></label>
+                  <input type="text" id="name" name="name" placeholder="e.g. Aarav Patel" autocomplete="name">
+                  <span class="form-error" data-error-for="name"></span>
+                </div>
+                <div class="form-group">
+                  <label for="email">Email Address <span class="req">*</span></label>
+                  <input type="email" id="email" name="email" placeholder="e.g. aarav@email.com" autocomplete="email">
+                  <span class="form-error" data-error-for="email"></span>
+                </div>
+                <div class="form-group">
+                  <label for="mobile">Mobile Number <span class="req">*</span></label>
+                  <input type="tel" id="mobile" name="mobile" placeholder="e.g. 9876543210" autocomplete="tel">
+                  <span class="form-error" data-error-for="mobile"></span>
+                </div>
+                <div class="form-group">
+                  <label for="course">Interested Course <span class="req">*</span></label>
+                  <select id="course" name="course">
+                    <option value="" selected disabled>Select a course</option>
+                    <option value="JEE Main & Advanced">JEE Main &amp; Advanced</option>
+                    <option value="NEET UG">NEET UG</option>
+                    <option value="Foundation (Class 8-10)">Foundation (Class 8-10)</option>
+                    <option value="Board Excellence">Board Excellence</option>
+                  </select>
+                  <span class="form-error" data-error-for="course"></span>
+                </div>
+                <div class="form-group sm:col-span-2">
+                  <label for="message">Message <span class="req">*</span></label>
+                  <textarea id="message" name="message" rows="4" placeholder="Tell us a bit about your goals..."></textarea>
+                  <span class="form-error" data-error-for="message"></span>
+                </div>
+              </div>
+
+              <button type="submit" class="btn-primary w-full justify-center mt-6">
+                <span>Send Message</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================= -->
+  <!-- FOOTER                         -->
+  <!-- ============================= -->
+  <footer class="footer">
+    <div class="max-w-7xl mx-auto px-5 md:px-8 py-16">
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-10">
+        <div>
+          <a href="#home" class="flex items-center gap-2 font-display font-extrabold text-xl text-paper">
+            <span class="inline-flex items-center justify-center w-8 h-8 rounded-lg bg-gradient-to-br from-gold to-gold-deep text-ink">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M12 2L2 20h20L12 2z" fill="currentColor"/></svg>
+            </span>
+            Vertex<span class="text-gold">Achievers</span>
+          </a>
+          <p class="text-sm text-paper/60 mt-4 leading-relaxed">Fifteen years of structured mentorship for JEE, NEET, Foundation and Board success.</p>
+          <div class="flex gap-3 mt-5">
+            <a href="#" class="social-icon" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1V8c0-.9.25-1.5 1.6-1.5H17V3.7c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1v2.2H8v3.1h2.6V21h2.9z"/></svg></a>
+            <a href="#" class="social-icon" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg></a>
+            <a href="#" class="social-icon" aria-label="YouTube"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="5" width="20" height="14" rx="4"/><path d="M10 9l5 3-5 3z" fill="currentColor" stroke="none"/></svg></a>
+            <a href="#" class="social-icon" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.6H3.6V21h3.3V8.6zM5.3 3a2 2 0 100 4 2 2 0 000-4zM21 21v-6.7c0-3.2-1.7-4.7-4-4.7-1.9 0-2.7 1-3.1 1.8V8.6h-3.3S10.6 9 10.6 21h3.3v-6.7c0-.4 0-.8.1-1.1.3-.7 1-1.5 2.1-1.5 1.5 0 2.1 1.1 2.1 2.8V21H21z"/></svg></a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Explore</h4>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#testimonials">Results</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Programs</h4>
+          <ul class="footer-links">
+            <li><a href="#courses">JEE Main &amp; Advanced</a></li>
+            <li><a href="#courses">NEET UG</a></li>
+            <li><a href="#courses">Foundation (8-10)</a></li>
+            <li><a href="#courses">Board Excellence</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Newsletter</h4>
+          <p class="text-sm text-paper/60 mb-3">Get scholarship-test dates and rank-talk invites.</p>
+          <form class="footer-newsletter" onsubmit="return false;">
+            <input type="email" placeholder="Your email" aria-label="Email for newsletter" required>
+            <button type="submit" aria-label="Subscribe"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; <span id="year"></span> Vertex Achievers Academy. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================= -->
+  <!-- FLOATING BUTTONS                -->
+  <!-- ============================= -->
+  <a href="https://wa.me/919876543210" target="_blank" rel="noopener" class="whatsapp-float" aria-label="Chat with us on WhatsApp">
+    <svg viewBox="0 0 32 32" fill="currentColor"><path d="M16.02 3C9.4 3 4.02 8.38 4.02 15c0 2.36.68 4.55 1.86 6.42L4 29l7.77-1.85A11.94 11.94 0 0016.02 27C22.64 27 28 21.62 28 15S22.64 3 16.02 3zm0 21.7c-1.98 0-3.83-.55-5.4-1.5l-.39-.23-4.6 1.1 1.13-4.48-.25-.4a9.65 9.65 0 01-1.5-5.2c0-5.36 4.36-9.72 9.72-9.72S25.74 9.64 25.74 15s-4.36 9.7-9.72 9.7zm5.36-7.28c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.66.15-.2.3-.76.96-.93 1.16-.17.2-.34.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.78-1.47-1.75-1.65-2.05-.17-.3-.02-.46.13-.6.13-.14.3-.34.45-.5.15-.18.2-.3.3-.5.1-.2.05-.38-.02-.53-.07-.15-.66-1.6-.9-2.18-.24-.58-.48-.5-.66-.5h-.56c-.2 0-.53.07-.8.38-.27.3-1.05 1.02-1.05 2.5s1.08 2.9 1.23 3.1c.15.2 2.13 3.25 5.17 4.55.72.31 1.28.5 1.72.63.72.23 1.38.2 1.9.12.58-.09 1.75-.72 2-1.4.24-.7.24-1.29.17-1.4-.07-.13-.27-.2-.57-.35z"/></svg>
+  </a>
+
+  <button id="back-to-top" type="button" aria-label="Back to top" class="back-to-top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+  </button>
+
+  <!-- Swiper.js JS CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
